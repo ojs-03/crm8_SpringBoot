@@ -1,0 +1,85 @@
+
+# ========================================
+# Build & Maven
+# ========================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (추후 사용 대비)
+.gradle/
+build/
+
+# ========================================
+# STS / Eclipse
+# ========================================
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+.metadata/
+bin/
+tmp/
+*.launch
+
+# ========================================
+# Other IDEs
+# ========================================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# ========================================
+# Java / Logs / Archives
+# ========================================
+*.class
+*.log
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# ========================================
+# Database
+# ========================================
+*.h2.db
+*.mv.db
+*.trace.db
+
+# ========================================
+# OS & Temp
+# ========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+*.orig
+
+# ========================================
+# Local secrets / env
+# ========================================
+application-local.yml
+application-local.properties
+application-secret.yml
+application-secret.properties
+.env
+*.env
